@@ -1,0 +1,336 @@
+/* Custom Pterodactyl Theme - Modern Dark Blue */
+
+:root {
+  --primary-color: #3b82f6;
+  --primary-hover: #2563eb;
+  --secondary-color: #1e40af;
+  --accent-color: #f59e0b;
+  --background-color: #0f172a;
+  --surface-color: #1e293b;
+  --surface-hover: #334155;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --border-color: #334155;
+  --success-color: #10b981;
+  --warning-color: #f59e0b;
+  --error-color: #ef4444;
+  --info-color: #06b6d4;
+}
+
+/* Global Styles */
+body {
+  background-color: var(--background-color) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Navigation Bar */
+.navbar {
+  background: linear-gradient(135deg, var(--surface-color) 0%, var(--secondary-color) 100%) !important;
+  border-bottom: 2px solid var(--primary-color) !important;
+}
+
+.navbar-brand {
+  color: var(--text-primary) !important;
+  font-weight: 600 !important;
+}
+
+.navbar-nav .nav-link {
+  color: var(--text-secondary) !important;
+  transition: color 0.3s ease !important;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--primary-color) !important;
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--primary-color) !important;
+  font-weight: 500 !important;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: var(--surface-color) !important;
+  border-right: 1px solid var(--border-color) !important;
+}
+
+.sidebar .nav-link {
+  color: var(--text-secondary) !important;
+  transition: all 0.3s ease !important;
+}
+
+.sidebar .nav-link:hover {
+  background-color: var(--surface-hover) !important;
+  color: var(--primary-color) !important;
+}
+
+.sidebar .nav-link.active {
+  background-color: var(--primary-color) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Cards */
+.card {
+  background-color: var(--surface-color) !important;
+  border: 1px solid var(--border-color) !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3) !important;
+}
+
+.card-header {
+  background-color: var(--secondary-color) !important;
+  border-bottom: 1px solid var(--primary-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.card-body {
+  color: var(--text-primary) !important;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover) !important;
+  border-color: var(--primary-hover) !important;
+}
+
+.btn-secondary {
+  background-color: var(--surface-color) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.btn-secondary:hover {
+  background-color: var(--surface-hover) !important;
+  border-color: var(--primary-color) !important;
+}
+
+/* Forms */
+.form-control {
+  background-color: var(--surface-color) !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.form-control:focus {
+  background-color: var(--surface-color) !important;
+  border-color: var(--primary-color) !important;
+  color: var(--text-primary) !important;
+  box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.25) !important;
+}
+
+.form-label {
+  color: var(--text-secondary) !important;
+}
+
+/* Tables */
+.table {
+  color: var(--text-primary) !important;
+}
+
+.table thead th {
+  background-color: var(--secondary-color) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.table tbody tr:hover {
+  background-color: var(--surface-hover) !important;
+}
+
+.table tbody td {
+  border-color: var(--border-color) !important;
+}
+
+/* Alerts */
+.alert-success {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+  border-color: var(--success-color) !important;
+  color: var(--success-color) !important;
+}
+
+.alert-warning {
+  background-color: rgba(245, 158, 11, 0.1) !important;
+  border-color: var(--warning-color) !important;
+  color: var(--warning-color) !important;
+}
+
+.alert-danger {
+  background-color: rgba(239, 68, 68, 0.1) !important;
+  border-color: var(--error-color) !important;
+  color: var(--error-color) !important;
+}
+
+.alert-info {
+  background-color: rgba(6, 182, 212, 0.1) !important;
+  border-color: var(--info-color) !important;
+  color: var(--info-color) !important;
+}
+
+/* Server Status */
+.server-status-online {
+  color: var(--success-color) !important;
+}
+
+.server-status-offline {
+  color: var(--error-color) !important;
+}
+
+.server-status-starting {
+  color: var(--warning-color) !important;
+}
+
+.server-status-stopping {
+  color: var(--warning-color) !important;
+}
+
+/* Progress Bars */
+.progress {
+  background-color: var(--surface-color) !important;
+}
+
+.progress-bar {
+  background-color: var(--primary-color) !important;
+}
+
+/* Badges */
+.badge-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.badge-secondary {
+  background-color: var(--surface-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.badge-success {
+  background-color: var(--success-color) !important;
+}
+
+.badge-warning {
+  background-color: var(--warning-color) !important;
+}
+
+.badge-danger {
+  background-color: var(--error-color) !important;
+}
+
+/* Modal */
+.modal-content {
+  background-color: var(--surface-color) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.modal-header {
+  background-color: var(--secondary-color) !important;
+  border-bottom: 1px solid var(--primary-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.modal-body {
+  color: var(--text-primary) !important;
+}
+
+.modal-footer {
+  background-color: var(--surface-color) !important;
+  border-top: 1px solid var(--border-color) !important;
+}
+
+/* Dropdown */
+.dropdown-menu {
+  background-color: var(--surface-color) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.dropdown-item {
+  color: var(--text-primary) !important;
+}
+
+.dropdown-item:hover {
+  background-color: var(--surface-hover) !important;
+  color: var(--primary-color) !important;
+}
+
+/* Pagination */
+.page-link {
+  background-color: var(--surface-color) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.page-link:hover {
+  background-color: var(--surface-hover) !important;
+  border-color: var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+
+.page-item.active .page-link {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+/* Code Blocks */
+code {
+  background-color: var(--surface-hover) !important;
+  color: var(--accent-color) !important;
+  padding: 2px 4px !important;
+  border-radius: 3px !important;
+}
+
+pre {
+  background-color: var(--surface-color) !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Console/Terminal */
+.console-output {
+  background-color: #000000 !important;
+  color: #00ff00 !important;
+  font-family: 'Courier New', monospace !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+/* Animations */
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+.loading {
+  animation: pulse 2s infinite;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-hover);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sidebar {
+    background-color: var(--surface-color) !important;
+  }
+  
+  .navbar {
+    background: linear-gradient(135deg, var(--surface-color) 0%, var(--secondary-color) 100%) !important;
+  }
+}

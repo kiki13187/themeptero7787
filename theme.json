@@ -1,0 +1,17 @@
+{
+  "name": "Custom Pterodactyl Theme",
+  "version": "1.0.0",
+  "description": "A custom theme for Pterodactyl Panel",
+  "author": "Theme Developer",
+  "license": "MIT",
+  "panel_version": "1.0.x",
+  "theme_config": {
+    "primary_color": "#3b82f6",
+    "secondary_color": "#1e40af",
+    "accent_color": "#f59e0b",
+    "background_color": "#0f172a",
+    "surface_color": "#1e293b",
+    "text_primary": "#f1f5f9",
+    "text_secondary": "#94a3b8"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "pterodactyl-gaming-theme",
+  "version": "1.0.0",
+  "description": "Thème Gaming moderne pour Pterodactyl Panel avec design sombre et animations fluides",
+  "main": "resources/scripts/components/Dashboard.tsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "watch": "vite build --watch",
+    "clean": "rimraf public/assets",
+    "lint": "eslint resources/scripts --ext .ts,.tsx",
+    "lint:fix": "eslint resources/scripts --ext .ts,.tsx --fix",
+    "type-check": "tsc --noEmit",
+    "build:production": "NODE_ENV=production vite build",
+    "build:dev": "vite build --mode development"
+  },
+  "keywords": [
+    "pterodactyl",
+    "theme",
+    "gaming",
+    "dark",
+    "react",
+    "tailwind",
+    "typescript"
+  ],
+  "author": "Theme Developer",
+  "license": "MIT",
+  "dependencies": {
+    "@fortawesome/fontawesome-svg-core": "^6.4.0",
+    "@fortawesome/free-solid-svg-icons": "^6.4.0",
+    "@fortawesome/react-fontawesome": "^0.2.0",
+    "@headlessui/react": "^1.7.14",
+    "@heroicons/react": "^2.0.17",
+    "@tailwindcss/forms": "^0.5.3",
+    "axios": "^1.4.0",
+    "chart.js": "^4.3.0",
+    "clsx": "^1.2.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.11.1",
+    "react-transition-group": "^4.4.5",
+    "framer-motion": "^10.12.16"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.6",
+    "@types/react-dom": "^18.2.4",
+    "@types/react-transition-group": "^4.4.6",
+    "@typescript-eslint/eslint-plugin": "^5.59.7",
+    "@typescript-eslint/parser": "^5.59.7",
+    "@vitejs/plugin-react": "^4.0.0",
+    "autoprefixer": "^10.4.14",
+    "eslint": "^8.41.0",
+    "eslint-plugin-react": "^7.32.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "postcss": "^8.4.24",
+    "rimraf": "^5.0.1",
+    "tailwindcss": "^3.3.2",
+    "typescript": "^5.0.4",
+    "vite": "^4.3.8"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/pterodactyl-gaming-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/pterodactyl-gaming-theme/issues"
+  },
+  "homepage": "https://github.com/your-username/pterodactyl-gaming-theme#readme"
+}
